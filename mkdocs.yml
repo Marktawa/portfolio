@@ -1,0 +1,6 @@
+site_name: Mark Munyaka
+theme:
+  name: material
+copyright: Copyright 2020–2026 Mark T. Munyaka. All Rights Reserved.
+extra:
+  generator: false
